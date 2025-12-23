@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+    <header>
+        <h1>Digital Clock</h1>
+    </header>
+    <main class="grid">
+        <!-- digital clock -->
+        <section class="card">
+            <h2>current time</h2>
+            <div class="clock-display">
+                <div class="clock-time" data-clock-time>00:00:00</div>
+            </div>
+        </section>
+        <!-- alarm -->
+         <sction class="card">
+            <h2>Alarm</h2>
+            <div class="feild-row">
+                <label for="alarm-time">Alarm Time</label>
+                <input type="time" id="alarm-time">
+            </div>
+            <div class="btn-row">
+                <button id="set-alarm" class="btn">set alarm</button>
+                <button id="clear-alarm" class="btn">clear </button>
+            </div>
+            <p class="status" id="alarm-status"> no alarm set</p>
+
+         </sction>
+         <!-- timer -->
+          <setion class="card">
+            <h2>Timer</h2>
+            <div class="feild-row">
+                <label for="countdown-minutes">Minutes:</label>
+                <input type="number" id="countdown-minutes" min="1" value="1"/>
+            </div>
+            <div class="big-display" id="countdown-display">00:00</div>
+            <div class="btn-row">
+                <button id="countdown-start" class="btn">start</button>
+                <button id="countdown-pause" class="btn">pause</button>
+                <button id="countdown-reset" class="btn">reset</button>
+            </div>
+            <p class="status" id="countdown-status">set timer and start</p>
+          </setion>
+    </main>
+    </div>
+    <script type="module" src="script.js"></script>
+    
+</body>
+</html>
